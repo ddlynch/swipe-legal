@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swipe — Support</title>
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --surface: #ffffff;
+      --border: #e6e3dc;
+      --text: #1f2328;
+      --muted: #5a6069;
+      --accent: #6c5ce7;
+      --accent-soft: #efeafd;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121417;
+        --surface: #1b1e24;
+        --border: #2c313a;
+        --text: #eef1f5;
+        --muted: #a1a8b3;
+        --accent: #a699ff;
+        --accent-soft: #262242;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 740px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.65rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 4px 0 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .lang-select {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--bg);
+      color: var(--text);
+      padding: 7px 12px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .contact-card {
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin: 20px 0 26px;
+    }
+    .contact-card h2 {
+      margin: 0 0 6px;
+      font-size: 1.08rem;
+    }
+    .contact-card p {
+      margin: 0;
+    }
+    h2 {
+      margin-top: 26px;
+      margin-bottom: 10px;
+      font-size: 1.14rem;
+      font-weight: 600;
+    }
+    h3 {
+      margin: 18px 0 6px;
+      font-size: 1.0rem;
+      font-weight: 600;
+    }
+    p {
+      color: var(--text);
+      font-size: 0.97rem;
+      margin: 0 0 10px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div>
+        <h1>Swipe — Support</h1>
+        <p class="subtitle">Hjælp og ofte stillede spørgsmål</p>
+      </div>
+      <select class="lang-select" aria-label="Language" onchange="window.location.href=this.value">
+        <option value="./support-en.html">English</option>
+        <option value="./support-tr.html">Türkçe</option>
+        <option value="./support-de.html">Deutsch</option>
+        <option value="./support-fr.html">Français</option>
+        <option value="./support-it.html">Italiano</option>
+        <option value="./support-es.html">Español</option>
+        <option value="./support-pt.html">Português</option>
+        <option value="./support-nl.html">Nederlands</option>
+        <option value="./support-ru.html">Русский</option>
+        <option value="./support-no.html">Norsk</option>
+        <option value="./support-da.html" selected>Dansk</option>
+        <option value="./support-sv.html">Svenska</option>
+        <option value="./support-fi.html">Suomi</option>
+      </select>
+    </header>
+
+    <section>
+      <p>Har du brug for hjælp til <strong>Swipe</strong>? Find hurtige svar nedenfor, eller kontakt os direkte.</p>
+
+      <div class="contact-card">
+        <h2>Kontakt os</h2>
+        <p>Ved fejl, feedback eller spørgsmål kan du skrive til <a href="mailto:utkudemir.101@gmail.com">utkudemir.101@gmail.com</a>.</p>
+      </div>
+
+      <h2>Ofte stillede spørgsmål</h2>
+
+      <h3>Hvordan spiller man Swipe?</h3>
+      <p>Skub en række eller kolonne for at flytte bogstaverne cyklisk og danne krydsende ord. Grøn betyder rigtig plads, Gul betyder i ordet på et andet sted, og Rød betyder ikke i ordet.</p>
+
+      <h3>Hvordan gendanner jeg mit annoncefrie abonnement?</h3>
+      <p>Åbn <strong>Indstillinger</strong> (tandhjulsikonet) i Swipe og tryk på <strong>Gendan køb</strong> med samme Apple-id eller Google-konto.</p>
+
+      <h3>Hvordan administrerer eller opsiger jeg mit abonnement?</h3>
+      <p>Abonnementer administreres direkte i dine kontoindstillinger i Apple App Store eller Google Play og kan opsiges når som helst.</p>
+
+      <h3>Hvordan skifter jeg sprog eller nulstiller fremgangen?</h3>
+      <p>I <strong>Indstillinger</strong> kan du skifte mellem 14 sprog (med uafhængig fremgang), aktivere mørk tilstand eller farveblindtilstand samt nulstille lokal fremgang.</p>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Swipe &middot; Utku Demir</span>
+      <a href="./privacy-da.html">Privatlivspolitik</a>
+    </footer>
+  </main>
+</body>
+</html>

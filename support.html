@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swipe — Support</title>
+  <meta http-equiv="refresh" content="1; url=./support-en.html" />
+  <script>
+    (function() {
+      var supported = ['en', 'tr', 'de', 'fr', 'it', 'es', 'pt', 'nl', 'ru', 'no', 'da', 'sv', 'fi'];
+      var navLang = ((navigator.language || 'en').toLowerCase()).split('-')[0];
+      if (navLang === 'nb' || navLang === 'nn') navLang = 'no';
+      var target = supported.indexOf(navLang) !== -1 ? navLang : 'en';
+      window.location.replace('./support-' + target + '.html');
+    })();
+  </script>
+</head>
+<body>
+  <p><a href="./support-en.html">Swipe Support</a></p>
+</body>
+</html>
