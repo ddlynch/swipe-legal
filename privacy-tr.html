@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swipe — Gizlilik Politikası</title>
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --surface: #ffffff;
+      --border: #e6e3dc;
+      --text: #1f2328;
+      --muted: #5a6069;
+      --accent: #6c5ce7;
+      --accent-soft: #efeafd;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121417;
+        --surface: #1b1e24;
+        --border: #2c313a;
+        --text: #eef1f5;
+        --muted: #a1a8b3;
+        --accent: #a699ff;
+        --accent-soft: #262242;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 740px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.65rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 4px 0 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .lang-select {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--bg);
+      color: var(--text);
+      padding: 7px 12px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    h2 {
+      margin-top: 26px;
+      margin-bottom: 8px;
+      font-size: 1.12rem;
+      font-weight: 600;
+    }
+    p, li {
+      color: var(--text);
+      font-size: 0.97rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 12px;
+    }
+    li { margin-bottom: 6px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div>
+        <h1>Swipe — Gizlilik Politikası</h1>
+        <p class="subtitle">Son güncelleme: 25 Aralık 2026</p>
+      </div>
+      <select class="lang-select" aria-label="Language" onchange="window.location.href=this.value">
+        <option value="./privacy-en.html">English</option>
+        <option value="./privacy-tr.html" selected>Türkçe</option>
+        <option value="./privacy-de.html">Deutsch</option>
+        <option value="./privacy-fr.html">Français</option>
+        <option value="./privacy-it.html">Italiano</option>
+        <option value="./privacy-es.html">Español</option>
+        <option value="./privacy-pt.html">Português</option>
+        <option value="./privacy-nl.html">Nederlands</option>
+        <option value="./privacy-ru.html">Русский</option>
+        <option value="./privacy-no.html">Norsk</option>
+        <option value="./privacy-da.html">Dansk</option>
+        <option value="./privacy-sv.html">Svenska</option>
+        <option value="./privacy-fi.html">Suomi</option>
+      </select>
+    </header>
+
+    <section>
+      <p>Bu Gizlilik Politikası, Utku Demir tarafından geliştirilen <strong>Swipe</strong> mobil uygulamasını (iOS ve Android) kullandığınızda bilgilerin nasıl toplandığını, kullanıldığını ve korunduğunu açıklar.</p>
+
+      <h2>1. Hesap Gerekmez ve Yerel Depolama</h2>
+      <p>Swipe herhangi bir üyelik veya giriş gerektirmez. Bölüm ilerlemeniz, istatistikleriniz, ayarlarınız ve Joker sayaçlarınız yalnızca cihazınızda yerel olarak saklanır. Yerel ilerlemenizi uygulama içi Ayarlar ekranından istediğiniz zaman sıfırlayabilirsiniz.</p>
+
+      <h2>2. Reklamlar (Google AdMob)</h2>
+      <p>Swipe, geçiş reklamları ve isteğe bağlı ödüllü video reklamlar göstermek için <strong>Google AdMob</strong> kullanır. Bulunduğunuz bölgeye ve verdiğiniz izinlere bağlı olarak Google ve reklam iş ortakları; kişiselleştirilmiş veya kişiselleştirilmemiş reklamlar sunmak ve geçersiz trafiği önlemek amacıyla cihaz tanımlayıcılarını (iOS'ta ATT izni verilirse IDFA, Android'de Reklam Kimliği), yaklaşık konumu (IP adresinden türetilen) ve reklam etkileşim verilerini işleyebilir.</p>
+      <ul>
+        <li>Google Gizlilik Politikası: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+        <li>Google'ın hizmetlerini kullanan uygulamalardan gelen verileri kullanımı: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a></li>
+      </ul>
+
+      <h2>3. Analitik ve Hata Raporlama (Firebase)</h2>
+      <p>Swipe, oyun dengesini iyileştirmek (bölüm tamamlama, hamle sayısı, tekrar deneme ve dil tercihi gibi anonim etkinlikler) ve uygulama çökmelerini tespit etmek için <strong>Google Firebase Analytics</strong> ve <strong>Firebase Crashlytics</strong> kullanır. Bu veriler yalnızca uygulama kalitesini ve kararlılığını artırmak amacıyla kullanılır.</p>
+      <ul>
+        <li>Firebase Gizlilik ve Güvenlik: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
+      </ul>
+
+      <h2>4. Uygulama İçi Abonelikler</h2>
+      <p>İsteğe bağlı aylık reklamsız abonelikler doğrudan Apple App Store veya Google Play Store üzerinden işlenir. Swipe ödeme kartı veya fatura bilgilerinizi toplamaz, işlemez veya saklamaz. Aboneliğinizi App Store veya Google Play hesap ayarlarınızdan istediğiniz zaman yönetebilir veya iptal edebilirsiniz.</p>
+
+      <h2>5. Gizlilik Tercihleriniz ve Haklarınız (GDPR / AB / Birleşik Krallık / iOS ATT)</h2>
+      <ul>
+        <li><strong>AB / Birleşik Krallık Onayı:</strong> Avrupa Ekonomik Alanı ve Birleşik Krallık'taki kullanıcılara ilk açılışta onay ekranı gösterilir; reklam izinleri uygulama içinde <strong>Ayarlar &rarr; Gizlilik Seçenekleri</strong> bölümünden her zaman değiştirilebilir.</li>
+        <li><strong>iOS Takip İzni:</strong> iOS cihazlarda <em>Ayarlar &rarr; Gizlilik ve Güvenlik &rarr; Takip</em> bölümünden izleme tercihlerinizi her zaman yönetebilirsiniz.</li>
+        <li><strong>Android Reklamlar:</strong> Android cihazlarda <em>Ayarlar &rarr; Google &rarr; Reklamlar</em> bölümünden kişiselleştirilmiş reklam tercihlerinizi düzenleyebilirsiniz.</li>
+      </ul>
+
+      <h2>6. Çocukların Gizliliği</h2>
+      <p>Swipe, 13 yaşın altındaki (veya ilgili ülkedeki dijital rıza yaşının altındaki) çocuklara yönelik değildir ve çocuklardan bilerek kişisel veri toplamaz.</p>
+
+      <h2>7. Politika Değişiklikleri</h2>
+      <p>Bu Gizlilik Politikası zaman zaman güncellenebilir. Değişiklikler güncellenmiş tarih bilgisi ile birlikte bu sayfada yayınlanır.</p>
+
+      <h2>8. İletişim</h2>
+      <p>Bu Gizlilik Politikası ile ilgili soru veya talepleriniz için bizimle <a href="mailto:utkudemir.101@gmail.com">utkudemir.101@gmail.com</a> adresinden iletişime geçebilirsiniz.</p>
+    </section>
+
+    <footer>
+      &copy; 2026 Swipe &middot; Utku Demir
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swipe — Informativa sulla privacy</title>
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --surface: #ffffff;
+      --border: #e6e3dc;
+      --text: #1f2328;
+      --muted: #5a6069;
+      --accent: #6c5ce7;
+      --accent-soft: #efeafd;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121417;
+        --surface: #1b1e24;
+        --border: #2c313a;
+        --text: #eef1f5;
+        --muted: #a1a8b3;
+        --accent: #a699ff;
+        --accent-soft: #262242;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 740px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.65rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 4px 0 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .lang-select {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--bg);
+      color: var(--text);
+      padding: 7px 12px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    h2 {
+      margin-top: 26px;
+      margin-bottom: 8px;
+      font-size: 1.12rem;
+      font-weight: 600;
+    }
+    p, li {
+      color: var(--text);
+      font-size: 0.97rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 12px;
+    }
+    li { margin-bottom: 6px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div>
+        <h1>Swipe — Informativa sulla privacy</h1>
+        <p class="subtitle">Ultimo aggiornamento: 25 dicembre 2026</p>
+      </div>
+      <select class="lang-select" aria-label="Language" onchange="window.location.href=this.value">
+        <option value="./privacy-en.html">English</option>
+        <option value="./privacy-tr.html">Türkçe</option>
+        <option value="./privacy-de.html">Deutsch</option>
+        <option value="./privacy-fr.html">Français</option>
+        <option value="./privacy-it.html" selected>Italiano</option>
+        <option value="./privacy-es.html">Español</option>
+        <option value="./privacy-pt.html">Português</option>
+        <option value="./privacy-nl.html">Nederlands</option>
+        <option value="./privacy-ru.html">Русский</option>
+        <option value="./privacy-no.html">Norsk</option>
+        <option value="./privacy-da.html">Dansk</option>
+        <option value="./privacy-sv.html">Svenska</option>
+        <option value="./privacy-fi.html">Suomi</option>
+      </select>
+    </header>
+
+    <section>
+      <p>La presente Informativa sulla privacy spiega come <strong>Swipe</strong> (sviluppato da Utku Demir) raccoglie, utilizza e protegge le informazioni quando utilizzi l'app mobile Swipe su iOS e Android.</p>
+
+      <h2>1. Nessun account richiesto e archiviazione locale</h2>
+      <p>Swipe non richiede registrazione né accesso. I progressi nei livelli, le statistiche, le impostazioni e i timer dei jolly vengono salvati localmente sul tuo dispositivo. Puoi ripristinare i progressi locali in qualsiasi momento dalle Impostazioni dell'app.</p>
+
+      <h2>2. Pubblicità (Google AdMob)</h2>
+      <p>Swipe utilizza <strong>Google AdMob</strong> per mostrare annunci interstitial e annunci video con premio facoltativi. A seconda della regione e delle preferenze di consenso, Google e i suoi partner pubblicitari possono raccogliere e trattare identificatori del dispositivo (come IDFA su iOS se autorizzato tramite App Tracking Transparency o ID pubblicitario su Android), posizione approssimativa (derivata dall'indirizzo IP) e dati diagnostici sulle interazioni pubblicitarie per mostrare annunci personalizzati o non personalizzati e prevenire frodi.</p>
+      <ul>
+        <li>Norme sulla privacy di Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+        <li>Come Google utilizza i dati delle app che usano i suoi servizi: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a></li>
+      </ul>
+
+      <h2>3. Analisi e segnalazione arresti anomali (Firebase)</h2>
+      <p>Swipe utilizza <strong>Google Firebase Analytics</strong> e <strong>Firebase Crashlytics</strong> per comprendere il bilanciamento del gioco (livelli completati, numero di mosse, tentativi e lingua scelta) e diagnosticare arresti anomali o errori tecnici. Questi dati vengono utilizzati esclusivamente per migliorare la qualità e la stabilità dell'app.</p>
+      <ul>
+        <li>Privacy e sicurezza di Firebase: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
+      </ul>
+
+      <h2>4. Abbonamenti in-app</h2>
+      <p>Gli abbonamenti mensili facoltativi senza pubblicità vengono gestiti direttamente da Apple App Store o Google Play Store. Swipe non raccoglie, elabora né conserva i dati della carta di pagamento o di fatturazione. Gli abbonamenti possono essere gestiti o annullati in qualsiasi momento dalle impostazioni del tuo account App Store o Google Play.</p>
+
+      <h2>5. Le tue scelte e diritti sulla privacy (GDPR / SEE / Regno Unito / iOS ATT)</h2>
+      <ul>
+        <li><strong>Consenso SEE / Regno Unito:</strong> Agli utenti nello Spazio Economico Europeo e nel Regno Unito viene mostrata una finestra di consenso al primo avvio; le preferenze pubblicitarie possono essere modificate in qualsiasi momento in <strong>Impostazioni &rarr; Opzioni privacy</strong>.</li>
+        <li><strong>Tracciamento iOS:</strong> Su iOS puoi gestire le autorizzazioni di tracciamento in qualsiasi momento in <em>Impostazioni &rarr; Privacy e sicurezza &rarr; Tracciamento</em>.</li>
+        <li><strong>Annunci Android:</strong> Su Android puoi reimpostare o disattivare la personalizzazione degli annunci in <em>Impostazioni &rarr; Google &rarr; Annunci</em>.</li>
+      </ul>
+
+      <h2>6. Privacy dei minori</h2>
+      <p>Swipe non è destinato a minori di 13 anni (o all'età applicabile per il consenso digitale nel tuo Paese) e non raccoglie consapevolmente dati personali da minori.</p>
+
+      <h2>7. Modifiche alla presente informativa</h2>
+      <p>Potremmo aggiornare periodicamente questa Informativa sulla privacy. Eventuali modifiche verranno pubblicate su questa pagina con una data di aggiornamento rivista.</p>
+
+      <h2>8. Contatti</h2>
+      <p>Per domande o richieste relative a questa Informativa sulla privacy, contattaci all'indirizzo <a href="mailto:utkudemir.101@gmail.com">utkudemir.101@gmail.com</a>.</p>
+    </section>
+
+    <footer>
+      &copy; 2026 Swipe &middot; Utku Demir
+    </footer>
+  </main>
+</body>
+</html>
